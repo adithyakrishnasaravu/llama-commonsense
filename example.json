@@ -1,0 +1,202 @@
+[
+    {
+        "question":"I have something in my head I want to share, what ways can I do that?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "write an essay",
+                "organize thoughts",
+                "speak information",
+                "summarize main points",
+                "have information"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"Bill is stuck in marsh when a man comes up to him peaking Cajun, where is he?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "low lands",
+                "new york",
+                "forest",
+                "louisiana",
+                "everglades"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"Sammy wanted to go to where the people were. Where might he go?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "race track",
+                "populated areas",
+                "the desert",
+                "apartment",
+                "roadblock"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"To locate a choker not located in a jewelry box or boutique where would you go?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "jewelry store",
+                "neck",
+                "jewlery box",
+                "jewelry box",
+                "boutique"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"The only baggage the woman checked was a drawstring bag, where was she heading with it?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "garbage can",
+                "military",
+                "jewelry store",
+                "safe",
+                "airport"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"Google Maps and other highway and street GPS services have replaced what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "united states",
+                "mexico",
+                "countryside",
+                "atlas",
+                "oceans"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"What is it called when you slowly cook using a grill?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "backyard",
+                "restaurant",
+                "crockpot",
+                "neighbor's house",
+                "barbeque"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"What could happen to a paper if you leave it outside even if it does not move?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "one material often recycled",
+                "ripped",
+                "saturated with water",
+                "one dimensional",
+                "crumpled"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"Where is a bald eagle safe?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "pine tree",
+                "open country",
+                "in washington",
+                "wildlife refuge",
+                "sky"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"When you play around with your dog they will have?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "alive",
+                "health",
+                "fun",
+                "playing dead",
+                "black"
+            ]
+        },
+        "answerKey":"C"
+    }
+]

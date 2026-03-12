@@ -1,0 +1,23 @@
+[
+    {
+        "question":"Danny found that the carpet did not ,match the drapes, which was disappointing, because this place was expensive.  But it was the only place in town that wasn't booked solid for the week and he needed it while he was in town, so he couldn't complain.   Where might this place be?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "brothel",
+                "restaurant",
+                "building",
+                "bowling alley",
+                "at hotel"
+            ]
+        },
+        "answerKey":"E",
+        "prediction":"C"
+    }
+]

@@ -1,0 +1,3502 @@
+[
+    {
+        "question":"When you get up in the morning before you begin work you should do what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "apply for job",
+                "sleep",
+                "concentrate",
+                "shower",
+                "just do"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"John went to a party that lasted all night.  Because of this, he didn't have time for what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "meeting",
+                "blowing off steam",
+                "stay home",
+                "partying hard",
+                "studying"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"What do you call the caretakers of a child?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "principal",
+                "birth",
+                "loving couple",
+                "act of sex",
+                "parents"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"Dan fell off a bar stool.  He did this because he was what than ever before?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "kitchen",
+                "drunker",
+                "tavern",
+                "restaurant",
+                "shorter"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"Where can you buy a two wheel transportation machine?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "boat",
+                "michigan",
+                "train station",
+                "bicycle shop",
+                "trunk of car"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"The vet found malignant tumors on the animals, what is their likely fate?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "euthanasia",
+                "pass water",
+                "die of cancer",
+                "feel pain",
+                "feel pleasure"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"Sam couldn't get back to sleep because of a dream he had.  It was a what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "awake",
+                "horror",
+                "dreamworker",
+                "reality",
+                "nightmare"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"A man takes a seat at a museum outside of Barcelona, where is he likely?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "in cinema",
+                "martorell",
+                "falling down",
+                "show",
+                "airplane"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"The player lifted his cornet and walked in rhythm, what was the player a member of?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "museum",
+                "high school band",
+                "marching band",
+                "orchestra",
+                "band"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"Where would a person light alcohol on fire to observe the reaction?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "supermarket",
+                "bar",
+                "pub",
+                "restaurants",
+                "chemistry lab"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"The chief saw his entire tribe wiped out, he was a leader with a single what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "peon",
+                "indian",
+                "minister",
+                "follower",
+                "employee"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"Where can I go to be a religious gentleman?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "club",
+                "restaurant",
+                "university",
+                "pub",
+                "church"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"Human beings learn about current events from what print item?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "question authority",
+                "melt",
+                "read newspapers",
+                "act",
+                "dictionary"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"Billy lived in the capital of his country, then he moved.  Where might he move to?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "small town",
+                "jail",
+                "lower case",
+                "contain governmental activities",
+                "lowercase"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"What do you feel when giving assistance to the needy?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "reward",
+                "boredom",
+                "pleasure",
+                "happiness",
+                "satisfaction"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"Where would you find a ticket booth and see a concert?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "clerk",
+                "indoors",
+                "movie theater",
+                "venue",
+                "auditorium"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"I'm having some food at my party, what will I need to serve it?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "zoo",
+                "pan",
+                "bowl",
+                "kitchen",
+                "spoon"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"If you want harmony, what is something you should try to do with the world?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "take time",
+                "make noise",
+                "make war",
+                "make peace",
+                "make haste"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"What would you use to find a place to stay?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "mexico",
+                "phone book",
+                "town",
+                "city",
+                "sun dial"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"The man often made smart remarks, like that any restaurant is a mexican restaurant where?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "city",
+                "mexica",
+                "san diego",
+                "spain",
+                "mexico"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"The victim was to take stand today, they were going to do what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "testify",
+                "runaway",
+                "witness",
+                "tell truth",
+                "go home"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"Where could a personal ficus live?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "cabin in the woods",
+                "california",
+                "front yard",
+                "conservatory",
+                "tropical forest"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"The smile gave away that the what was one of happiness?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "manual",
+                "rainbow",
+                "cry",
+                "frown",
+                "make others happy too"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"It was a long trip from the farm, so he stayed in a hotel when he arrived at the what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "bed away from home",
+                "wwii bunker",
+                "resort",
+                "las vegas",
+                "city"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"James saw a kite flying in the sky.  He traced the string back to its origin and found it.  Where did the string begin?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "end of line",
+                "hobby shop",
+                "his hand",
+                "toy store",
+                "child's hand"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"Though she had a disability, what did her encouraging and positive coach see in her?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "qualification",
+                "strength",
+                "pity",
+                "competence",
+                "potential"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"What is someone who isn't clever, bright, or competent called?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "clumsy",
+                "ineffectual",
+                "dull",
+                "clumsy",
+                "stupid"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"If you want to learn about the world and understand the real reasons behind cultural norms and mores, you have achieved a sense of what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "enlightenment",
+                "open mind",
+                "confusion",
+                "smartness",
+                "anger"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"What are people likely to do when an unexpected decent outcome occurs?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "kill each other",
+                "thank god",
+                "experience pain",
+                "hatred",
+                "talk to each other"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"What type of non-vegetarian soup is one likely to find a potato?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "beef stew",
+                "own kitchen",
+                "clam chowder",
+                "kitchen cabinet",
+                "pantry"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"Why might a person be known as a liar?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "have no home",
+                "false information",
+                "hungry",
+                "made fun of",
+                "brain tumor"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"He was beginning to regret taking the fight when he saw how what his opponent was?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "fun",
+                "joy",
+                "satisfaction",
+                "confident",
+                "pride"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"James bought a new set of tire chains and put them somewhere he could find them.  Where would he put them?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "gear shift",
+                "garage",
+                "kitchen",
+                "jewelry store",
+                "hardware store"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"Blue read material outside of his comfort zone because he wanted to gain what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "new perspective",
+                "entertained",
+                "understanding",
+                "hunger",
+                "tired eyes"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"Many homes in this country are built around a courtyard. Where is it?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "candidate",
+                "spain",
+                "lawn",
+                "asshole",
+                "office complex"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"Athletes soak in hot tubs to relieve what after playing baseball?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "fame",
+                "errors",
+                "pain",
+                "strikes",
+                "sore muscles"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"Where are you when you're about to use your plane ticket?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "pocket",
+                "terrorists hands",
+                "airport",
+                "sea ship",
+                "briefcase"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"Some people prefer releasing energy through work while others prefer to release it through what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "motion",
+                "stretch",
+                "exercise",
+                "movement",
+                "muscles"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"Where are people likely to become impatient?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "end of line",
+                "buildings",
+                "apartment",
+                "neighbor's house",
+                "address"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"When not in use where on your property would you store you bucket?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "utility closet",
+                "outside",
+                "well",
+                "garden shed",
+                "garage"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"What do you write letter in in America?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "syllable",
+                "post office",
+                "envelope",
+                "english alphabet",
+                "word"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"The homeowner frowned at the price of gas, what did he have to do later?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "own home",
+                "mail property tax payments",
+                "board windows",
+                "cut grass",
+                "receive mail"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"She was always helping at the senior center, it brought her what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "satisfaction",
+                "heart",
+                "feel better",
+                "pay",
+                "happiness"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"What are our bodies doing after having food?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "falling down",
+                "digesting",
+                "gas",
+                "weight gain",
+                "not hungry"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"Where would you find a fox that is made up?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "storybook",
+                "woods",
+                "hen house",
+                "natural habitat",
+                "back yard"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"James noticed that his penis was bigger. .  How might he act toward his plastic surgeon?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "accidental",
+                "detestable",
+                "effusive",
+                "enabled",
+                "apathetic"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"What is a treat that you dog will enjoy?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "salad",
+                "petted",
+                "affection",
+                "bone",
+                "lots of attention"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"While waiting for this appointment, people often read magazines.",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "doctor",
+                "train station",
+                "newsagent",
+                "market",
+                "table"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"Why does having a disability sometimes making academic tasks hard for a person?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "mentally challenged",
+                "have choice",
+                "lots of space",
+                "hungry",
+                "acknowledgment"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"Alabama is full of different people, but they are all citizens of what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "united states",
+                "deep south",
+                "floribama",
+                "gulf states",
+                "florabama"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"How can someone die from eating hamburger?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "gas",
+                "getting full",
+                "mad cow disease",
+                "death",
+                "feel full"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"The child was politely waiting for dessert, he was eventually rewarded for his what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "timing",
+                "expenditure of time",
+                "getting bored",
+                "anger",
+                "patience"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"What is someone doing if he or she is sitting quietly and his or her eyes are moving?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "reading",
+                "meditate",
+                "fall asleep",
+                "bunk",
+                "think"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"Where could you find a shark before it was caught?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "pool hall",
+                "tomales bay",
+                "marine museum",
+                "business",
+                "desert"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"If you spend all your time buying and not saving what is is likely to happen?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "using money",
+                "feel better",
+                "ocean",
+                "losing money",
+                "go broke"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"If someone laughs after surprising them they have a good sense of what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "joy",
+                "fight",
+                "frightened",
+                "humor",
+                "laughter"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"What do singers need to do before a show?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "warm up",
+                "use microphones",
+                "clear throats",
+                "create music",
+                "sound beautiful"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"How can a human cross a river and not mess up their hair?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "wisconsin",
+                "waterfall",
+                "hatred",
+                "bridge",
+                "valley"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"The goal was to hit the target, but a projectile ball can't hit anything if it isn't in what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "motion",
+                "ocean",
+                "flintlock",
+                "arcade",
+                "tennis court"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"Why would one try to avoid work?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "making money",
+                "leave home",
+                "success",
+                "malaise",
+                "bad mood"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"Humans need shelter to survive.  They usually find shelter where?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "underpass",
+                "homes",
+                "workplace",
+                "school",
+                "space shuttle"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"When a person with mental illness receives medication and therapy, what has happened?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "cause irrational behaviour",
+                "recur",
+                "effectively treated",
+                "managed",
+                "cause suffering"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"The bald eagle flew from Mount St Helen's to the Puget Sound and all over what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "washington state",
+                "utah",
+                "pacific northwest",
+                "northern california",
+                "the desert"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"Where would you get a shower curtain if you do not have one?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "department store",
+                "restaurant",
+                "hotel",
+                "dime store",
+                "bathtub"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"If a person is working a lot, what are they likely trying to earn?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "much money",
+                "own house",
+                "creativity",
+                "new car",
+                "caregiver"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"Setting up framing, truss and beam are some of the first steps in what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "new construction",
+                "warehouse",
+                "driving",
+                "ceiling",
+                "bridge"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"Pens, computers, text books and paper clips can all be found where?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "desktop",
+                "university",
+                "drawer",
+                "table",
+                "work"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"Why would you take a bus to work?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "commute",
+                "flying",
+                "get somewhere",
+                "travel",
+                "go home"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"Name a location where you would not want to find mice.",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "loft",
+                "attic",
+                "bell cat",
+                "countryside",
+                "laboratory"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"What would be happening if you are pretending to be a police officer?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "fighting",
+                "misunderstanding",
+                "deception",
+                "play",
+                "distrust"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"The child wasn't allowed in the kitchen but still wanted to help, what could it do to help in the dining room?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "set table",
+                "form opinions",
+                "make honey",
+                "become adult",
+                "gather flowers"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"If you're reading a newspaper from another country what are you doing?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "learning about world",
+                "education",
+                "get angry",
+                "concern",
+                "eat cake"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"What was the man encouraged to do after he expressed his anger violently?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "cool off",
+                "punch",
+                "illustrate point",
+                "fight",
+                "release energy"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"Where is a broadcast studio likely to be heard?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "microphone",
+                "arena",
+                "radio station",
+                "trees",
+                "town"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"Where may you be if you're buying pork chops at a corner shop?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "england",
+                "town",
+                "desert",
+                "kentucky",
+                "iowa"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"What might a very large table be?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "dining room",
+                "conference",
+                "kitchen",
+                "in a lake",
+                "demonstration"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"Danny found an old film in a sealed what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "clingfilm",
+                "disneyland",
+                "cave",
+                "cabinet",
+                "movie"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"Where would you find a basement that can be accessed with an elevator?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "eat cake",
+                "closet",
+                "church",
+                "office building",
+                "own house"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"Where is a good place to store pamphlets in your home or office?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "library",
+                "health department",
+                "mail box",
+                "drawer",
+                "bookstore"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"What geographic area is a lizard likely to be?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "ball stopped",
+                "west texas",
+                "arid regions",
+                "garden",
+                "warm place"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"Though the thin film seemed fragile, for it's intended purpose it was actually nearly what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "indestructible",
+                "durable",
+                "undestroyable",
+                "indestructible",
+                "unbreakable"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"Where are sheep likely to live?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "school",
+                "meadow",
+                "lamb",
+                "farm",
+                "fairgrounds"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"The newlyweds began copulating their marriage, they wanted many what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "babies",
+                "odors",
+                "sadness",
+                "rapport",
+                "ejaculation"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"More people should lower the guard and just have fun, we don't got long just what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "enjoy living",
+                "happy",
+                "enjoyable",
+                "get laid",
+                "do enjoy"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"He walked into the room and had a great shock, his friends had what him?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "expected",
+                "wanting",
+                "calm",
+                "thundershock",
+                "surprised"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"Joe plays a percussion instrument in something.  What might be play in?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "own home",
+                "music store",
+                "marching band",
+                "orchestra",
+                "party"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"What kind of cold storage could you find in your house?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "ice pack",
+                "freezer",
+                "laboratory",
+                "warehouse",
+                "refrigerator"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"Stark was just having fun, and he wasn't hurting anyone.  What might have he been doing?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "painting his nails",
+                "playing marbles",
+                "constructing",
+                "need for rest",
+                "wild ride"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"This is an unavoidable physiological consequence of running.  What is it?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "breathlessness",
+                "increased heart rate",
+                "falling down",
+                "muscle bulk",
+                "calluses"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"Because of his anger he couldn't clearly explain or what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "cool off",
+                "write letter",
+                "get mad",
+                "illustrate point",
+                "destroy enemy"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"I you believe in god, where will you go when you die?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "heaven",
+                "church",
+                "imagination",
+                "synagogue",
+                "monastery"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"What do people typically do while playing guitar?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "cry",
+                "hear sounds",
+                "singing",
+                "arthritis",
+                "making music"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"The program kept getting errors, the amateur end user began to what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "get mad",
+                "compile",
+                "debug",
+                "write code",
+                "get frustrated"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"Where would you find gazelle under a G?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "open field",
+                "ivory coast",
+                "dictionary",
+                "steppe",
+                "encyclopedia"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"To play sports professionally you must do what very often?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "wash your clothes",
+                "get in shape",
+                "practice",
+                "take off uniform",
+                "stretch"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"What are candles good for eliminating?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "shelf",
+                "board",
+                "church",
+                "table",
+                "dark"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"The cat carefully navigated the area, they do everything they can to avoid what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "get wet",
+                "eat vegetables",
+                "falling",
+                "wool sweater",
+                "sharp claws"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"Where do you head to travel to a star?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "night sky",
+                "galaxy",
+                "outer space",
+                "hollywood",
+                "eat cake"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"What must happen for an animal to and it's offspring to continue livng?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "death",
+                "flying",
+                "reproducing",
+                "food consumed",
+                "eventually die"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"From where do aliens arrive?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "outer space",
+                "weekly world news",
+                "roswell",
+                "universe",
+                "mars"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"What does a stove do to the place that it's in?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "cool house",
+                "warm room",
+                "gas or electric",
+                "burn child",
+                "brown meat"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"John felt a snake slither over him as he rested.  He was afraid to raise his covers for fear of startling it.  Where might he be?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "pet shops",
+                "oklahoma",
+                "basement",
+                "bedroom",
+                "dreams"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"Where would you go to get some pamphlets if you want to own them?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "bookstore",
+                "drawer",
+                "health department",
+                "mail box",
+                "library"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"The butt was bare, and Sam couldn't stop staring at it.  It was very what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "full",
+                "ample",
+                "covered",
+                "bareword",
+                "ample"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"A farmer sees a weasel in the woods, where is the farmer?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "chicken coop",
+                "beach",
+                "fairytale",
+                "great outdoors",
+                "corn fields"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"If you are awaking multiple times throughout the night because a lot is on your mind, what is a likely cause?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "irritability",
+                "depression",
+                "getting out of bed",
+                "happiness",
+                "discomfort"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"The lock kept the steering wheel from moving, but the thief still took his chances and began to work on the what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "keep cloesd",
+                "train",
+                "ignition switch",
+                "drawer",
+                "firearm"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"Nature creates more beautiful structures than those that are what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "artificial",
+                "indoors",
+                "city",
+                "man made",
+                "eat cake"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"Where would you get a toothpick if you do not have any?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "box",
+                "grocery store",
+                "eyes",
+                "chewing",
+                "mouth"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"There were times where kids wanted to know a definition, so there was a nice big dictionary in the what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "pocket",
+                "classroom",
+                "table",
+                "library",
+                "shelf"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"What is likely to have a better school cafeteria?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "high school",
+                "canteen",
+                "polytechnic",
+                "large room",
+                "all kinds of schools"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"What will likely happen after stabbing to death a person?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "gruesome",
+                "being arrested",
+                "pool of blood",
+                "mess",
+                "grisly"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"She was in an affair, what did that end upon discovery by her husband?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "relationship",
+                "marriage",
+                "fidelity",
+                "love",
+                "divorce"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"I am looking for honey right from the source, where should I look?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "last all night",
+                "beehive",
+                "farmer's market",
+                "jar",
+                "honeyful"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"What can happen when you contemplate alone for a long time?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "daydream",
+                "headache",
+                "get ideas",
+                "sleep",
+                "become distracted"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"Where do adults use glue sticks?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "classroom",
+                "desk drawer",
+                "at school",
+                "office",
+                "kitchen drawer"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"If the wood texture is not smooth it is what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "gilded",
+                "porous",
+                "solid",
+                "painted",
+                "less dense than water"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"Where will a cheap book be found?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "bookstore",
+                "classroom",
+                "discount store",
+                "school room",
+                "bedside table"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"How would you get from one side of a canal to another?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "michigan",
+                "amsterdam",
+                "venice",
+                "bridge",
+                "barges to travel on"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"While people just throw coins down them now, what originally had a pail to be lowered for it's intended use?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "garage",
+                "utility room",
+                "slide",
+                "wishing well",
+                "garden"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"They were hoping their campaign would create a rise in awareness of the problem and hopefully do what to its effect?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "set",
+                "fall",
+                "park",
+                "descend",
+                "reduce"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"What does an actor do when they are bored of their roles?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "mask",
+                "branch out",
+                "wear costume",
+                "pretend",
+                "sing songs"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"What very large group of western citizens has bees everywhere?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "united states",
+                "space station",
+                "trash can",
+                "field of flowers",
+                "bouquet of flowers"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"The man started to learn jogging, what was he hoping to do?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "exhaustion",
+                "getting in shape",
+                "fitness",
+                "injure himself",
+                "fatigue"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"Running errands with screaming kids will likely cause what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "efficiency",
+                "insanity",
+                "aggravation",
+                "tiredness",
+                "stress"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"What makes someone a nomad?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "unpleasant things",
+                "hangnail",
+                "have no home",
+                "have no car",
+                "schizophrenia"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"What does a person from Avalon live in?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "pain",
+                "meaningful work",
+                "english house",
+                "cotton candy",
+                "headache"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"Where does a wild bird usually live?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "cage",
+                "sky",
+                "countryside",
+                "desert",
+                "windowsill"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"Tweed is a rare fabric in modern clothing, what brand should I look for when buying it?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "scotland",
+                "brown",
+                "fabric store",
+                "clothing stores",
+                "eddie bauer"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"If you wanted a license to catch crabs, what government office would you go to?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "most offices",
+                "fish department",
+                "fancy restaurant",
+                "government submarine",
+                "chesapeake bay"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"To get out of there the person had to keep on walking, they had to keep on what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "moving forward",
+                "locomotion",
+                "blisters",
+                "rollerskate",
+                "exercise"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"James thought of criminal justice like a computer program.  It need to work right.   What ideas might James not like?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "manual",
+                "process information",
+                "power down",
+                "control model",
+                "reason exists"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"Jesse  enjoyed remembering the past because he helped him understand it.  And understanding the past helped him with doing what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "phoning",
+                "nostalgia",
+                "writing down",
+                "active",
+                "being prepared"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"What is a place that is far away from your house and where you could consume beer?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "refrigerator",
+                "friend's house",
+                "keg",
+                "neighbor's house",
+                "kitchen"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"If while driving to work another car makes a careless maneuver, what emotion might you feel?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "boredom",
+                "happiness",
+                "transportation cost",
+                "getting there",
+                "road rage"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"The traveling business man was glad his credit card had perks, it offset the high prices for travel from a what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "car",
+                "theatre",
+                "airport",
+                "hotel",
+                "disneyland"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"What is a possible outcome for committing murder?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "problems",
+                "incarceration",
+                "trial",
+                "imprisonment",
+                "prosecution"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"What happens someone who is bad play poker?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "think",
+                "ante up",
+                "drink",
+                "win money",
+                "losing money"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"Though a mouse might prefer your house, you might also see him where?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "tin",
+                "department store",
+                "garden",
+                "small hole",
+                "cupboard"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"Jan tested the current, and noticed that it was high.  He thought that the wires might have too much what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "later",
+                "updated",
+                "still",
+                "resistance",
+                "now"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"The man in the white suit was very lazy.  He did nothing useful.  Meanwhile, the ban in the blue had put in effort and was very what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "restless",
+                "active",
+                "lazybutt",
+                "productive",
+                "hard work"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"What would friends do if they need each others' help?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "call each other",
+                "group together",
+                "understand each other",
+                "meet for lunch",
+                "part company"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"What do the terms need to be in order to compete against someone?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "cheat",
+                "fair",
+                "in competition",
+                "practice",
+                "sabotage"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"What very cold area in the east can a crab be found?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "fish market",
+                "shallow waters",
+                "atlantic ocean",
+                "fresh water",
+                "shore line"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"He needed more information to fix it, so he consulted the what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "chickens",
+                "google",
+                "newspaper",
+                "online",
+                "manual"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"Why do some people get passports and go to different locations?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "believe in god",
+                "smoke marijuana",
+                "desire to travel",
+                "use weapons",
+                "throw away"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"Jane works for the government as a senator, where does she spend a lot of time?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "capitol building",
+                "everything",
+                "washington d.c",
+                "russia",
+                "canada"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"During a shark filled tornado where should you not be?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "marine museum",
+                "pool hall",
+                "noodle house",
+                "bad movie",
+                "outside"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"The teacher played on the upright piano, she was explaining the song to all the students in the what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "music room",
+                "bathroom",
+                "house",
+                "living room",
+                "music store"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"Where are horses judged on appearance?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "race track",
+                "fair",
+                "raised by humans",
+                "in a field",
+                "countryside"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"Stabbing to death of a person is what sort of way to die?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "pool of blood",
+                "gruesome",
+                "charming",
+                "being arrested",
+                "killing"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"what does someone have that causes them committing murder?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "problems",
+                "distress",
+                "fear",
+                "go to jail",
+                "killer"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"Many towns and cities have trash cans where on sidewalks?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "hospital",
+                "park",
+                "corner",
+                "motel",
+                "office"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"If you have to read a book that is very dry and long you may become what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "have time",
+                "boring",
+                "learn new",
+                "enjoyable",
+                "bored"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"Where is a likely place to store unused soap?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "cabinet",
+                "supermarket",
+                "jail",
+                "butt",
+                "own home"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"Her son scraped his knee, she fetched a bottle of peroxide from the what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "supermarket",
+                "diaper bag",
+                "liquor store",
+                "hollow log",
+                "medicine cabinet"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"After standing up I had to sit right back down, why would I feel like this?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "train",
+                "effort",
+                "balance",
+                "feet",
+                "muscles"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"Most people make stupid assumptions that are based on their prejudices.  What might they do instead to achieve better outcomes?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "set table",
+                "think",
+                "read books",
+                "play games",
+                "lie"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"Where can you find a number of wind instruments together in public?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "music store",
+                "create music",
+                "zoo",
+                "music room",
+                "symphony"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"The chef wanted to perfect his craft, what did he do?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "thin potatos",
+                "prepare food",
+                "study french cooking",
+                "drink",
+                "cook dinner"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"If a heifer is really high quality, you might take her where?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "home",
+                "dairy farm",
+                "cattle show",
+                "dairy barn",
+                "corral"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"What happens to a body after death?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "rebirth",
+                "human experience",
+                "sadness",
+                "decomposition",
+                "obesity"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"There's some new buying products designed to get you money if you have none. The first step is that it will show you how to declare what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "tax return",
+                "bankruptcy",
+                "pleasure",
+                "debt",
+                "spending money"
+            ]
+        },
+        "answerKey":"B"
+    },
+    {
+        "question":"Where can books be read?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "cabinet",
+                "backpack",
+                "table",
+                "shelf",
+                "sink"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"When a human is earning money, where are they often found?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "deep thought",
+                "park",
+                "friend's house",
+                "place of work",
+                "school"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"Where would a person be doing when having to wait their turn?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "have patience",
+                "get in line",
+                "sing",
+                "stand in line",
+                "turn left"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"What do you want someone to do when you illustrate point?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "did not understand",
+                "accepting",
+                "make clear",
+                "understood",
+                "understanding"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"If somebody is working at a reception desk, they are located at the front entrance of the what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "motel",
+                "hostel",
+                "building",
+                "lobby",
+                "office park"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"Where do you keep extra clothing on a hike?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "person",
+                "hamper",
+                "closet",
+                "upstairs",
+                "backpack"
+            ]
+        },
+        "answerKey":"E"
+    },
+    {
+        "question":"What would someone use a personal key for?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "car stand",
+                "at hotel",
+                "own home",
+                "front door",
+                "bus depot"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"What may you have after awaking after a night of heavy drinking?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "get up",
+                "discomfort",
+                "discomfort",
+                "headache",
+                "shock"
+            ]
+        },
+        "answerKey":"D"
+    },
+    {
+        "question":"Where do all animals live?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "the moon",
+                "fairgrounds",
+                "surface of earth",
+                "meadow",
+                "zoos"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"What does a child learn to do before school?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "count to ten",
+                "state name",
+                "dress herself",
+                "clean room",
+                "socialize"
+            ]
+        },
+        "answerKey":"C"
+    },
+    {
+        "question":"Where could a sloth live?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "tropical jungle",
+                "manual",
+                "work",
+                "transit",
+                "countryside"
+            ]
+        },
+        "answerKey":"A"
+    },
+    {
+        "question":"He wasn't the hugging type, even when he meet friend he'd just do what?",
+        "choices":{
+            "label":[
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+            ],
+            "text":[
+                "have sex",
+                "smile",
+                "hug each other",
+                "conversation",
+                "handshake"
+            ]
+        },
+        "answerKey":"E"
+    }
+]
